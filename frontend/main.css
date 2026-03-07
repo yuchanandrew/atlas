@@ -3,10 +3,11 @@ body {
     display: flex;
     flex: 1;
     flex-direction: column;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
-    height: 100vh;
+    height: 130vh;
     background: linear-gradient(45deg, aliceblue, mistyrose, honeydew);
+    background-repeat: no-repeat;
 }
 .main-div {
     background-color:transparent;
@@ -25,16 +26,26 @@ body {
     width: 70%;
     text-align: center;
 }
+
+.p2 {
+    position: relative;
+    font-size: x-large;
+    width: 70%;
+    text-align: center;
+}
+
 .band {
     color:#db5926;
     font-weight: bold;
 }
 
 .song-container {
+    position: relative;
     width: 25%;
     height: 25%;
     justify-content: center;
     align-items: center;
+    block-size: auto;
     margin-top: 12px;
 }
 
@@ -167,4 +178,68 @@ body {
         opacity: 0;
         background-color: transparent;
     }
+}
+
+.more-songs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.song-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1;
+}
+
+.song-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2;
+}
+
+.song-3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 3;
+}
+
+.song-4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-column: 4;
+}
+
+.additional-song {
+    width: 70%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 30px;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.additional-song:hover {
+    transform: scale(1.05);
+    filter:brightness(0.9);
+}
+
+.additional-song-p {
+    display: flex;
+}
+
+.additional-song-a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
