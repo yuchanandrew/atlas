@@ -1,0 +1,170 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, aliceblue, mistyrose, honeydew);
+}
+.main-div {
+    background-color:transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 75%;
+    max-height: 100vh;
+}
+
+.title {
+    display: flex;
+    text-decoration: underline;
+}
+.p {
+    font-size: x-large;
+    width: 70%;
+    text-align: center;
+}
+.band {
+    color:#db5926;
+}
+
+.song-container {
+    width: 25%;
+    height: 25%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.song-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.song-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 90%;
+    aspect-ratio: 1 / 1;
+    background-color: black;
+    border-radius: 30px;
+    animation: ping 8s infinite;
+    z-index: 1;
+}
+
+.song-wrapper:hover::before {
+    animation: none;
+}
+
+.song {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../assets/siamese_dream.jpg");
+    background-size: cover;
+    background-position: center;
+    max-width: 90%;
+    aspect-ratio: 1 / 1;
+    border-radius: 30px;
+    transition: transform 0.3s;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.song:hover {
+    background-image: url("../assets/siamese_dream_remastered.jpg");
+    transform: scale(1.05);
+}
+
+.song-title {
+    justify-content: center;
+    grid-column: 2;
+    font-size: x-large;
+}
+
+.ping-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: black;
+    z-index: 0;
+    border-radius: 30px;
+}
+
+.ping {
+    animation: ping 8s infinite;
+    transition: ease-in-out;
+}
+
+.ping:hover {
+    animation: none;
+}
+
+@keyframes ping {
+    0% {
+        scale: 1;
+        opacity: 1;
+        background-color: #db5926;
+    }
+    24% {
+        scale: 1.15;
+        opacity: 0;
+        background-color: #db5926;
+    }
+    25% {
+        scale: 1;
+        opacity: 0;
+        background-color: transparent;
+    }
+    26% {
+        scale: 1;
+        opacity: 1;
+        background-color: #88436E;
+    }
+    49% {
+        scale: 1.15;
+        opacity: 0;
+        background-color: #88436E;
+    }
+    50% {
+        scale: 1;
+        opacity: 0;
+        background-color: transparent;
+    }
+    51% {
+        scale: 1;
+        opacity: 1;
+        background-color: #913000;
+    }
+    74% {
+        scale: 1.15;
+        opacity: 0;
+        background-color: #88436E;
+    }
+    75% {
+        scale: 1;
+        opacity: 0;
+        background-color: transparent;
+    }
+    76% {
+        scale: 1;
+        opacity: 1;
+        background-color: #ec79b0;
+    }
+    99% {
+        scale: 1.15;
+        opacity: 0;
+        background-color: #ec79b0;
+    }
+    100% {
+        scale: 1;
+        opacity: 0;
+        background-color: transparent;
+    }
+}
