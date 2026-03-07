@@ -28,6 +28,7 @@ body {
 }
 .band {
     color:#db5926;
+    font-weight: bold;
 }
 
 .song-container {
