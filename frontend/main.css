@@ -65,7 +65,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url("../assets/siamese_dream.jpg");
+    background-image: url("atlas/assets/siamese_dream.jpg");
     background-size: cover;
     background-position: center;
     max-width: 90%;
@@ -77,7 +77,7 @@ body {
 }
 
 .song:hover {
-    background-image: url("../assets/siamese_dream_remastered.jpg");
+    background-image: url("atlas/assets/siamese_dream_remastered.jpg");
     transform: scale(1.05);
 }
 
